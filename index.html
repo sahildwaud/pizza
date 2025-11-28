@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Hub</title>
+    <style>
+      * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 15px 30px;
+  border-radius:10px ;
+}
+
+.logo img {
+  height: 90px;
+  width: 110px;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  margin-left: auto;
+  gap: 30px;
+}
+
+.nav li a {
+  text-decoration: none;
+  color: black;
+  font-weight:700px;
+  transition: color 0.3s;
+}
+
+.nav li a:hover {
+  color: red;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%; /* appears just below Pages */
+  left: 0;
+  background-color: white;
+  min-width: 170px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  z-index: 999;
+}
+
+.dropdown-content a {
+  color: red;
+  padding: 12px 16px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #f2f2f2;
+}
+
+/* SHOW ON HOVER */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+}
+
+.hero-text {
+  width: 55%;
+}
+
+.hero-text h1 {
+  color: #803d3b;
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 20px; 
+  display: flex;
+}
+
+.hero-text p {
+  margin-bottom: 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.hero-text img {
+	animation:spin 3s linear infinite;
+}
+@keyframes spin {
+	from{
+	transform:rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+.footer{
+  width: 100%;
+  height: 250px;
+  background-color: orange;
+  display: flex;
+}
+.footer .company {
+  display: flex;
+  margin-top:20px;
+  margin-left: 30px;
+  margin-right: 30px;
+  width: 170px;
+  height: 300px;
+  font-family: Yu Gothic UI;
+
+}
+.footer .working {
+
+  display: flex;
+  margin-left: 30px;
+  margin-top: 20px;
+  margin-right: 30px;
+  width: 170px;
+  height: 300px;
+  font-family: Yu Gothic UI; 
+  
+}
+.footer .contact {
+  display: flex;
+  margin-top: 20px;
+  margin-left: 30px;
+  margin-right: 20px;
+  width: 170px;
+  height: 300px;
+  font-family: Yu Gothic UI;
+}
+.footer .message{
+			display: flex;
+			margin-top: 20px;
+			margin-left: 30px;
+			margin-right: 20px;
+			width: 170px;
+			height: 300px;
+			font-family: Yu Gothic UI;
+		}
+  .footer .follow{
+    display:flex;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 20px;
+    width: 170px;
+    height: 300px;
+    font-family: Yu Gothic UI ;
+  }
+.follow ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.follow ul li {
+  margin: 10px 0;
+}
+
+.follow ul li a {
+  color: black;
+  font-size: 20px;
+  text-decoration: none;
+  margin-left: 50px;
+}
+
+.follow ul li a:hover {
+  color: white;
+}
+
+</style>
+
+</head>
+<body>
+  <header>
+  <div class="nav">
+    <div class="logo">
+      <img src="logo.png" alt="">
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</li></a>
+      <li><a href="sevice.html">Service</a></li>
+      <li><a href="menu.html">Menu</a></li>
+
+      <li class="dropdown">
+        <a href="pages.html">Pages▼</a>
+        <div class="dropdown-content">
+          <a href="#">Booking</a>
+          <a href="#">Our Team</a>
+          <a href="#">Testimonials</a>
+        </div>
+      </li>
+
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+  </header>
+  <hr style="margin-top: -10px;">
+  <section class="hero">
+        <div class="hero-text">
+          <h1 style="display: flex;">Good Food Choices are <br>Good Investment</h1>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis voluptatibus quisquam maxime accusantium. 
+            Quasi soluta aspernatur distinctio totam magni quam hic dolor ad dicta possimus quia dolorum error, assumenda blanditiis.</p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Modi sit voluptatem nemo, corrupti eos laboriosam temporibus sint veritatis unde minus,
+             nisi provident id earum animi quisquam libero voluptates exercitationem dolorem!</p>
+          <button style="background-color: #dcae5a; margin-left: 50px; width: 105px; height: 30px; margin-top: 30px; border: 2px solid #ad7612; border-radius: 5px;">Order Now</button>
+          <img src="home.png" style="width: 300px; margin-left: 700px; margin-top: -270px;">
+          </div>
+        
+  </section>
+  <hr style="margin-top:-15px;">
+  <div class="coffee">
+  	<img src="about-1.jpg" width="200px" height="200px" style="display: flex; margin-left: 20px; margin-top: 20px; border-radius: 10px;">
+		<img src="about-2.jpg" width="150px" height="150px" style="display: flex; margin-left: 240px; margin-top:-150px; border-radius: 10px;">
+		<img src="about-3.jpg" width="150px" height="150px" style="display: flex; margin-left:70px; margin-top:20px; border-radius: 10px;">
+		<img src="about-4.jpg" width="200px" height="200px" style="display:flex; margin-left:240px; margin-top:-150px; border-radius: 10px;">
+		<p style="margin-left: 530px; color: orange; margin-top: -350px; font-family: Kaufmann BT;">About Us_____</p>
+    <h2 style="margin-left: 530px;">Welcome to coffee Point</h2>
+    <p style="margin-left: 530px; color: blue; font-size: 15px;">Why to Choose us ?</p>
+    <p style="margin-left: 530px; margin-top: 10px; font-size: 15px;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia, ea deleniti quos,
+      id suscipit fugiat fuga sapiente explicabo harum eveniet enim perferendis vel, minus ut vero molestiae. Animi, blanditiis amet.</p>
+    <p style="margin-left: 530px; margin-top: 10px; font-size: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, repellendus magnam reiciendis sed adipisci ipsum consequatur saepe fugiat harum iusto,
+       accusamus quo ducimus culpa illum consectetur. Tempore expedita minima libero!</p>
+  <div class="first" style="width: 5px; height: 40px; background-color: orange; margin-left: 530px; margin-top: 33px;"></div>
+  <p style="display: flex; margin-left: 545px; margin-top: -37px; font-size: 30px; color: orange;">25</p>
+  <p style="display: flex; margin-left: 590px; margin-top: -29px; font-size: 15px;">Years of</p>
+  <p style="display: flex ; margin-left:590px; margin-top:1px; font-size: 20px;">EXPERIENCE</p>
+  <div class="second" style="width: 5px; height:40px; background-color: orange; margin-left:800px; margin-top:-40px;"></div>
+  <p style="display:flex; margin-left:815px; margin-top: -37px; font-size:30px; color: orange;">70</p>
+  <p style="display: flex; margin-left: 855px; margin-top: -30px; font-size: 15px; ">Popular</p>
+  <p style="display: flex; margin-left: 855px; margin-top: 1px; font-size: 20px; ">KNOWN CHEFS</p>
+  <div class="read">
+    <button style="background-color: #dcae5a; margin-left: 530px; width: 105px; height: 30px; margin-top: 30px; border: 2px solid #ad7612; border-radius: 5px;">Read More</button>
+  </div>
+  <hr style="margin-top: 90px; padding-bottom: 30px;">
+			
+  </div>
+  
+  <section id="contact">
+  <div class="footer">
+		<div class="company">
+			<div class="box1">
+				<h2>Company</h2>
+				<p style="margin-top: 30px; font-size: 15px;">About us</p>
+				<p style="margin-top: 5px; font-size: 15px;">Contact US</p>
+				<p style="margin-top: 5px; font-size: 15px;">Book a Table</p>
+				<p style="margin-top: 5px; font-size: 15px;">Privacy policy</p>
+				<p style="margin-top: 5px; font-size: 15px;">Terms & Condition </p>
+
+			</div>
+      </div>
+      <div class="working">
+        <div class="box2">
+        <h2>Working Hrs</h2>
+        <p style="margin-top: 30px; font-size: 15px;">Monday-Saturday</p>
+        <p style="margin-top: 5px; font-size: 15px;">08AM - 10PM</p>
+        <br>
+        <P style="margin-top: 5px; font-size: 15px;">Sunday</P>
+        <p style="margin-top: 5px; font-size: 15px;">10AM - 09PM</p>
+        </div>
+      </div>
+
+      <div class="contact">
+        <div class="box3">
+        <h2>Contact us</h2>
+        <p style="margin-top: 30px; font-size: 15px;">653 road, Mumbai , India</p>
+        <p style="margin-top: 5px; font-size: 15px;">+91 728653778</p>
+        <p style="margin-top: 5px; font-size: 15px;">coffeepoint@gmail.com</p>
+        </div>
+      </div>
+      <div class="message">
+        <div class="box4">
+        <h3>Message</h3>
+        <p>For any Question Send Message,</p>
+        <input type="number" name="" placeholder="Enter your Mobile Number" style="height:30px; outline: none; border: none; border-radius:5px; margin-top: 15px;">
+        <input type="email" name="" placeholder="Enter Your Email" style="height:30px; outline: none; border: none; border-radius:5px; margin-top: 15px;">
+        <button style="width: 100px; height: 30px; margin-left: 30px; margin-top: 10px; background-color: blue; color:white;">Send Message</button>
+        </div>
+      </div>
+      <div class="follow">
+  <div class="box5">
+    <h2>Follow Us</h2>
+    <ul>
+      <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+      <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+      <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+      <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+    </ul>
+  </div>
+</div>
+</div>
+</section>
+</body>
+</html>
